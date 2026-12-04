@@ -1,0 +1,14 @@
+{
+  "name": "quota-maxxing-free",
+  "owner": {
+    "name": "JCK"
+  },
+  "description": "Your quota, in your face. A free Claude Code usage band.",
+  "plugins": [
+    {
+      "name": "quota-maxxing-free",
+      "source": "./",
+      "description": "Your quota, in your face. 5-hour and weekly Claude Code limits above the prompt, with pace arrows and reset countdown."
+    }
+  ]
+}

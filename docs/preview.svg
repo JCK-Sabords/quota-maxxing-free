@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="144" viewBox="0 0 700 144" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">
+<rect width="700" height="144" rx="12" fill="#262624"/>
+<text x="20" y="34" fill="#a3a099">S</text>
+<svg x="36" y="29" xmlns="http://www.w3.org/2000/svg" width="22" height="3" viewBox="0 0 22 3"><rect width="22" height="3" rx="1.5" fill="#8b8b8b" fill-opacity="0.25"/><rect width="9" height="3" rx="1.5" fill="#539bf5"/></svg>
+<text x="66" y="34" fill="#539bf5">39%</text>
+<text x="100" y="34" fill="#d4af37" font-weight="600">$1.23</text>
+<text x="150" y="34" fill="#a3a099">│</text>
+<text x="174" y="34" fill="#a3a099">5h</text>
+<svg x="196" y="27" xmlns="http://www.w3.org/2000/svg" width="48" height="6" viewBox="0 0 48 6"><rect width="48" height="6" rx="3" fill="#8b8b8b" fill-opacity="0.25"/><rect width="40.8" height="6" rx="3" fill="#ff8700"/></svg>
+<text x="252" y="34" fill="#eceae4" font-weight="600">85%</text>
+<svg x="286" y="25" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#e5534b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0 0)" d="M2 2L8 8M3.5 8H8V3.5"/></svg>
+<text x="306" y="34" fill="#a3a099">2h</text>
+<text x="340" y="34" fill="#a3a099">│</text>
+<text x="364" y="34" fill="#a3a099">Week</text>
+<svg x="404" y="27" xmlns="http://www.w3.org/2000/svg" width="48" height="6" viewBox="0 0 48 6"><rect width="48" height="6" rx="3" fill="#8b8b8b" fill-opacity="0.25"/><rect width="14.9" height="6" rx="3" fill="#57ab5a"/></svg>
+<text x="460" y="34" fill="#eceae4" font-weight="600">31%</text>
+<svg x="494" y="25" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#57ab5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0 0)" d="M2 8L8 2M3.5 2H8V6.5"/></svg>
+<text x="514" y="34" fill="#a3a099">3d</text>
+<text x="668" y="34" fill="#eceae4" font-weight="600">⋮</text>
+<line x1="20" y1="48" x2="680" y2="48" stroke="#44423e" stroke-width="1"/>
+<text x="20" y="66" fill="#a3a099">S: this session. Context <tspan fill="#539bf5" font-weight="600">39%</tspan> full, cost at API prices: <tspan fill="#d4af37" font-weight="600">$1.23</tspan>.</text>
+<text x="20" y="86" fill="#a3a099">5h: 5-hour limit, <tspan fill="#eceae4" font-weight="600">85%</tspan> used, resets in 2h.<tspan dx="8" fill="#e5534b" font-weight="600">↘</tspan><tspan dx="6">a bit fast</tspan></text>
+<text x="20" y="106" fill="#a3a099">Week: 7-day limit, <tspan fill="#eceae4" font-weight="600">31%</tspan> used, resets in 3d.<tspan dx="8" fill="#57ab5a" font-weight="600">↗</tspan><tspan dx="6">some room</tspan></text>
+<text x="20" y="128" fill="#a3a099">Arrows: usage compared with time elapsed.</text>
+</svg>
