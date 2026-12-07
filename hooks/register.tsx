@@ -97,7 +97,7 @@ export const register: Register = (on, rawOptions) => {
     ].filter((item): item is Row => item.limit !== undefined)
 
     const { Box, Text, Button } = $.ui.resolve(e)
-    // At the right end of the band: opens and closes the explanations under it.
+    // At the right end of the band: opens and closes the explanations above it.
     const helpButton = <Button key="help" label="⋮" plain dimColor={!isHelpOpen} onPress={() => toggleHelp($)} />
     // The blocks from the left, the button against the right edge.
     const asBand = (blocks: RenderChildren) => (
@@ -122,14 +122,14 @@ export const register: Register = (on, rawOptions) => {
         )}
       </Text>
     )
-    // The band alone, or with what it shows said in words under it: one line per block.
+    // The band alone, or with what it shows said in words above it: one line per block. The band
+    // stays last, so it does not move and the ⋮ is still under the pointer to close.
     const withHelp = (band: RenderElement, arrow: (pace: Pace) => RenderElement): RenderElement => {
       if (!isHelpOpen) return band
       const hasArrow = options.showPace && limits.some(({ limit }) => limit.pace !== undefined)
       const context = figures.context === undefined ? undefined : Math.round(figures.context)
       return (
         <Box flexDirection="column" width="100%">
-          {band}
           {options.showSession && <Box key="help-session">{say(text.help.session(options.sessionLabel, context, figures.cost))}</Box>}
           {limits.map(({ key, window, label, limit }) => {
             const percent = Math.round(limit.percent)
@@ -144,6 +144,7 @@ export const register: Register = (on, rawOptions) => {
             )
           })}
           {hasArrow && <Box key="help-notes">{say([text.help.paceNote])}</Box>}
+          {band}
         </Box>
       )
     }

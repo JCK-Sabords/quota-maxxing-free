@@ -130,7 +130,7 @@ for (const surface of ['terminal', 'desktop'] as const) {
     await ui.unmount()
   })
 
-  test(`${surface}: the ⋮ button opens the explanations under the band, and closes them`, FRENCH, async ($, on) => {
+  test(`${surface}: the ⋮ button opens the explanations above the band, and closes them`, FRENCH, async ($, on) => {
     const clock = mock.clock(on, { now: NOW })
     engine(on)
     await measure($, clock)
@@ -165,6 +165,19 @@ for (const surface of ['terminal', 'desktop'] as const) {
       expect(holders[0].props).toMatchObject({ width: '100%', justifyContent: 'space-between' })
       expect(isHelpButton(holders[0].children.flat(Infinity).at(-1))).toBe(true)
     }
+    await ui.unmount()
+  })
+
+  // The band is anchored above the prompt: what opens must grow upwards, or the ⋮ moves away.
+  test(`${surface}: the explanations open above the band, which stays the last line`, async ($, on) => {
+    const clock = mock.clock(on, { now: NOW })
+    engine(on)
+    await measure($, clock)
+    const ui = await $.ui.mount({ ...BAND, surface } as never)
+    await ui.press({ key: 'help' })
+    const root: any = await ui.drawn()
+    const last = root.children.flat(Infinity).filter(Boolean).at(-1)
+    expect(elements(last).some(isHelpButton)).toBe(true)
     await ui.unmount()
   })
 

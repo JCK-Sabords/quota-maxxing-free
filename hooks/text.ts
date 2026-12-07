@@ -12,7 +12,7 @@ export type Strings = {
   // Tooltips of the desktop drawings.
   context: string
   pace: string
-  // The explanations under the band: one line per block, with the figures it shows.
+  // The explanations above the band: one line per block, with the figures it shows.
   help: {
     session: (label: string, context: number | undefined, cost: string) => Part[]
     limit: (label: string, window: 'fiveHour' | 'week', percent: number, resetsIn: string | undefined) => Part[]

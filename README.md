@@ -2,7 +2,7 @@
 
 **Your quota, in your face.** A Claude Code mod that puts your 5-hour and weekly limits right above the prompt, before they ambush you mid-bug.
 
-<img src="docs/preview.svg" alt="The quota-maxxing free band: context and cost of the session, 5-hour and weekly limits with pace arrows and countdown, with the explanations opened under it" width="700">
+<img src="docs/preview.svg" alt="The quota-maxxing free band: context and cost of the session, 5-hour and weekly limits with pace arrows and countdown, with the explanations opened above it" width="700">
 
 ## What you see
 
@@ -13,7 +13,7 @@
 | `5h` and `Week`, gauge and % | how much of your 5-hour and 7-day limits is used (green under 50, yellow under 75, orange under 90, red beyond) |
 | arrows | usage against time elapsed: ↗↗ lots of room, ↗ some room, → on pace, ↘ a bit fast, ↘↘ way too fast |
 | `2h`, `3d` | time before the limit resets |
-| ⋮ | explains every figure in plain words, with its current value, right under the band |
+| ⋮ | explains every figure in plain words, with its current value, right above the band. The ⋮ stays put, so a second click closes it |
 
 ## Light on your machine
 
