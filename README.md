@@ -48,7 +48,7 @@ Works in the Claude Code desktop app and the terminal. Tested with Claude Code 2
 
 ## One release, on purpose
 
-This free edition is a single release: bugs get fixed, features do not get added. Wondering which session ate your quota? That is the job of a Pro edition, in the works.
+This free edition is a single release: bugs get fixed, features do not get added. Wondering which session ate your quota, and when you will hit the wall? That is the job of [quota-maxxing Pro](https://jck-sabords.github.io/token-maxxing/quota/): click the three dots on its demo band to see it snitch.
 
 Want to know what you cost Anthropic instead? Meet [token-maxxing](https://github.com/JCK-Sabords/token-maxxing).
 
